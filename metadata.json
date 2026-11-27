@@ -1,0 +1,8 @@
+{
+  "name": "SnowChat",
+  "description": "Multi-AI collaborative group-chat workspace powered by Puter.js with live app preview and Google Chat integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
